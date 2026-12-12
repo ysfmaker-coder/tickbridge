@@ -1,0 +1,4 @@
+/build*/
+*.part
+*.class
+__pycache__/
